@@ -129,4 +129,8 @@ Name the service as lab-dummy
 EXAMPLE: For the "group sudo:x:27:owl,labuser" it means Group name(The name of the group) : Password placeholder(Group passwords aren't used, so it's always x) : GID(The group's numeric ID) : Members(Users in the group (comma-separated). Empty means no secondary members).
 <img width="1920" height="1080" alt="Screenshot (117)" src="https://github.com/user-attachments/assets/cfe40946-6dbb-4882-ab34-4e6ae4aa74e8" />
 
-3) 
+3) Now, lets make the new user in the group, lets name it as "labtest1" using command: **sudo useradd -m labtest1** and to check whether the user present in t he database or not use command: **sudo cat /etc/passwd**
+4) Now, add the password to the user using command: **sudo passwd labtest1** and to view password in hashed form use command: **sudo cat /etc/shadow**
+5) Now, login to the user created using the password just generated using: **su labtest1**
+6) Lets change the group for the user from existing to the "devs" group using command: **sudo usermod -aG devs student1** and to check its group use command: **groups student1**
+7) 
