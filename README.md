@@ -1,4 +1,4 @@
-# Parrot-OS-setup-and-Set-ups
+<img width="698" height="241" alt="p" src="https://github.com/user-attachments/assets/d34d70d7-231f-4c82-9cd0-da1a70509349" /># Parrot-OS-setup-and-Set-ups
 Custom personal cybersecurity lab built on a Parrot OS, tailored to a specific security focus. Includes applied security hardening, configuration verification, and full documentation with evidence of the setup.
 
 # INSTALLATION AND SETUP of VM with PARROT OS:
@@ -147,4 +147,21 @@ EXAMPLE: For the "group sudo:x:27:owl,labuser" it means Group name(The name of t
 8) Now, Let's change the login shell for the newly added user using command: **sudo usermod -s /bin/zsh labtest1** and to check it use command: **getent passwd labtest1**.
 <img width="1920" height="449" alt="Screenshot (124)" src="https://github.com/user-attachments/assets/748fbc1a-8274-4f0e-9b55-0dfd97cf2f81" />
 
+# CHANGING OWNERSHIP AND REAS-WRITE PRIVILAGES FOR FILE
+1) Let's create a file name as "test.txt" and location of file is given to "/srv/test" as if text file is in root than the new user get permission denied to access it.
+2) Write something inside it and check the privileges of the file and whom it is given to.
+<img width="698" height="241" alt="p" src="https://github.com/user-attachments/assets/0ebfec33-c95e-4e09-bc50-37565547d0a3" />
 
+3) Now, login to new user i.e. labtest1 and check its privileges. It seen that the user only able to read it not able to write it. As in above image it is clearly visible that only root has read-write access rest has only read access.
+<img width="698" height="176" alt="Screenshot 2026-12-08 170347" src="https://github.com/user-attachments/assets/8ca13f6c-ba0f-4591-b6cf-0ee5dfddfabe" />
+
+4) Now, lets make the new user i.e. labtest1 owner and give him the privileges to write also.
+<img width="707" height="438" alt="Screenshot (126)" src="https://github.com/user-attachments/assets/d071f882-c7cf-4bed-adf5-4c8ea5bbaa4f" />
+
+5) Now, again login to the new user using credentials and check whether it able to write or not.
+<img width="709" height="223" alt="Screenshot (127)" src="https://github.com/user-attachments/assets/ad528d9c-ad03-4311-8e41-8fe610cf2f1a" />
+
+6) Now, user also able to right we able to change privileges of new user and give it the read and write privileges like root user.
+
+# DATA RECOVERY OR BACKUP USING SNAPSHOT
+1)
