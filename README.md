@@ -1,4 +1,5 @@
-<img width="698" height="241" alt="p" src="https://github.com/user-attachments/assets/d34d70d7-231f-4c82-9cd0-da1a70509349" /># Parrot-OS-setup-and-Set-ups
+# BUILDING AND CUSTOMISING THE CYBERSECURITY LAB
+
 Custom personal cybersecurity lab built on a Parrot OS, tailored to a specific security focus. Includes applied security hardening, configuration verification, and full documentation with evidence of the setup.
 
 # INSTALLATION AND SETUP of VM with PARROT OS:
@@ -164,4 +165,24 @@ EXAMPLE: For the "group sudo:x:27:owl,labuser" it means Group name(The name of t
 6) Now, user also able to right we able to change privileges of new user and give it the read and write privileges like root user.
 
 # DATA RECOVERY OR BACKUP USING SNAPSHOT
-1)
+1) Data Backup and Initial stage recovery is the crucial step during any malware analysis or the system get affected with any malware.
+2) Now, lets take example that my system has active SSH service and also active Firewall service with SSH service packets blocked by user to protect the open SSH port. Take snapshot of this stage.
+<img width="1920" height="1080" alt="Screenshot (100)" src="https://github.com/user-attachments/assets/ba98d34b-34d1-4eee-b1f5-31f7fbfd8765" />
+
+3) Now, disable and stop the SSH service and also disable the firewall service also.
+<img width="1242" height="603" alt="Screenshot (101)" src="https://github.com/user-attachments/assets/ff609942-207a-4b9d-95e5-9a08f62b8916" />
+<img width="1242" height="603" alt="Screenshot (101)" src="https://github.com/user-attachments/assets/a3d38377-8594-4e2f-87c5-925ae63c7106" />
+
+4) Now, to restore the initial stage. Click on the Revert to the snapshot stage option present on the topbar. Clicking on it and confirming yes the whole VM with revert back to its initial stage at which that snapshot was taken.
+<img width="1920" height="1080" alt="Screenshot (103)" src="https://github.com/user-attachments/assets/bbd7ec19-1392-46e4-85d0-7f549c82d2ed" />
+<img width="1920" height="1080" alt="Screenshot (104)" src="https://github.com/user-attachments/assets/14a5e6a8-f958-4269-b002-ec781267cc0d" />
+<img width="1920" height="1080" alt="Screenshot (105)" src="https://github.com/user-attachments/assets/ffa067ae-4bbc-4120-9025-5ef762c98c71" />
+<img width="1920" height="1080" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/ceef87c2-1384-487c-8ddf-160c05957103" />
+
+5) Now, Lets verify that our SSH services and Firewall is active or not.
+<img width="1920" height="1080" alt="Screenshot (107)" src="https://github.com/user-attachments/assets/f7cd71c6-ac1f-4374-b57d-4a3cb9b9d5d5" />
+
+6) This shows own snapshot backup worked successfully.
+
+
+******************************************************************************************THANK YOU******************************************************************************************
