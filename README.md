@@ -117,7 +117,7 @@ Name the service as lab-dummy
 3) Now use journalctl -t lab-dummy command to view the PID of the service. Journalctl reads the systemd journal, the central log that systemd collects from almost everything on the system.
 <img width="1920" height="726" alt="s" src="https://github.com/user-attachments/assets/227daf7d-0ab8-4446-b776-b89ae4cbf982" />
 
-4) Now, Kill the service using either Kill -15 [SERVICE NAME] to kill the service gracefully or use Kill -9 [SERVICE NAME] to kill service forcefully.
+4) Now, Kill the service using either Kill -15 [SERVICE NAME] to kill the service gracefully or use Kill -9 [SERVICE NAME] to kill service forcefully. When killed gracefully it comes written when we see using jounalctl command while when killed forcefully, nothing show in journalctl instead when check status of service there it show status failed.
 <img width="1920" height="351" alt="f" src="https://github.com/user-attachments/assets/523649f8-0633-4f75-8db2-73308172b216" />
-
-5) 
+<img width="1920" height="1080" alt="Screenshot (114)" src="https://github.com/user-attachments/assets/e0c9cc3b-0c85-4388-a19d-ece27b905771" />
+ 
