@@ -130,7 +130,21 @@ EXAMPLE: For the "group sudo:x:27:owl,labuser" it means Group name(The name of t
 <img width="1920" height="1080" alt="Screenshot (117)" src="https://github.com/user-attachments/assets/cfe40946-6dbb-4882-ab34-4e6ae4aa74e8" />
 
 3) Now, lets make the new user in the group, lets name it as "labtest1" using command: **sudo useradd -m labtest1** and to check whether the user present in t he database or not use command: **sudo cat /etc/passwd**
+<img width="1920" height="1080" alt="Screenshot (118)" src="https://github.com/user-attachments/assets/bc0e8959-3ef4-495e-a195-1014b1ab1a5d" />
+<img width="1920" height="364" alt="b" src="https://github.com/user-attachments/assets/80490d09-8d73-434a-bbf7-1e0a5fe49cf6" />
+
 4) Now, add the password to the user using command: **sudo passwd labtest1** and to view password in hashed form use command: **sudo cat /etc/shadow**
+<img width="1920" height="1080" alt="Screenshot (119)" src="https://github.com/user-attachments/assets/5cd31df8-b280-41ed-8894-839af90b16c9" />
+<img width="1705" height="406" alt="g" src="https://github.com/user-attachments/assets/f15142e6-60be-4a5b-b115-14e0c54fb8f9" />
+
 5) Now, login to the user created using the password just generated using: **su labtest1**
-6) Lets change the group for the user from existing to the "devs" group using command: **sudo usermod -aG devs student1** and to check its group use command: **groups student1**
-7) 
+<img width="1718" height="509" alt="Screenshot (120)" src="https://github.com/user-attachments/assets/8da8475e-710c-45c2-be2d-e7144fd2e8ef" />
+
+6) Let's change the group for the user from existing to the "devs" group using command: **sudo usermod -aG devs labtest1** and to check its group use command: **groups labtest1**
+<img width="1920" height="1080" alt="Untitled Design (2)" src="https://github.com/user-attachments/assets/967f1eea-56c5-45cf-80bd-214897691260" />
+
+7) With above command the user is now shifted to the devs group.
+8) Now, Let's change the login shell for the newly added user using command: **sudo usermod -s /bin/zsh labtest1** and to check it use command: **getent passwd labtest1**.
+<img width="1920" height="449" alt="Screenshot (124)" src="https://github.com/user-attachments/assets/748fbc1a-8274-4f0e-9b55-0dfd97cf2f81" />
+
+
