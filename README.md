@@ -23,4 +23,20 @@ Custom personal cybersecurity lab built on a Parrot OS, tailored to a specific s
 <img width="1920" height="1080" alt="Screenshot (73)" src="https://github.com/user-attachments/assets/eb3f0a59-e361-4337-932b-c2333baffd9a" />
 <img width="1920" height="1080" alt="Screenshot (74)" src="https://github.com/user-attachments/assets/0e81771f-1e50-400f-a6ff-9af9b5b39019" />
 
-9) 
+# SERVICES IN PARROT OS
+1) Parrot OS has many services in running, failed, exited, active and in inactive conditions.
+2) To list all the services available in the VM use command: **systemctl list-units --type=services**
+<img width="1920" height="1080" alt="Screenshot (75)" src="https://github.com/user-attachments/assets/da45d8b4-ad98-4d3f-898b-7c3ed162970f" />
+
+3) To enable the new services that are present but not in running.
+4) Let's start the **SSH** service in the system. To check the status use: **systemctl status ssh**
+<img width="1920" height="1080" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/db422fd5-73ef-414c-a265-bd988fcd61e3" />
+
+5) Start the service using: **sudo systemctl enable --now ssh** and check its staus.
+<img width="1920" height="1080" alt="Screenshot (78)" src="https://github.com/user-attachments/assets/10b1c16a-9ad1-4189-b595-af2381691a24" />
+
+6) To disable it use: **sudo systemctl disable --now ssh**
+<img width="1250" height="181" alt="Screenshot (99)" src="https://github.com/user-attachments/assets/378d1110-4903-4aae-87a2-5d759aad256a" />
+
+# REMOTE ACCESS TO THE TARGET MACHINE USING SSH PORT
+1) 
