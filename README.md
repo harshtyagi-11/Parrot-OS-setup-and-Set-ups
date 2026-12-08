@@ -99,3 +99,7 @@ EXAMPLE: To refuse the packets from or to the ssh service use: **sudo ufw deny 2
 <img width="1920" height="1080" alt="Screenshot (98)" src="https://github.com/user-attachments/assets/6bb724f6-cb09-4cb9-80a5-9a8f50eb77b7" />
 
 7) This shows that the firewall is now activated and rule is to deny the SSH request.
+8) Now, use you Remote machine to ping the VM on its open ssh port, if you successful then the result must be show: failed
+
+
+9) 
