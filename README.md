@@ -43,7 +43,7 @@ Custom personal cybersecurity lab built on a Parrot OS, tailored to a specific s
 <img width="1920" height="1080" alt="f524bb27-4f8e-4997-9c49-8c82c2e27afb" src="https://github.com/user-attachments/assets/02b46eaf-8362-4b4a-9c7c-21d33cbf6daf" />
 
 2) As a result of port scanning, it showing that ssh port is open.
-3) Now, open the Attack machine(windows) and use command: **ssh @[TARGET NAME][TARGET IP]**
+3) Now, open the Attack machine(windows) and use command: **ssh [TARGET NAME]@[TARGET IP]**
 <img width="1920" height="1080" alt="220b49f5-e6b9-4fb4-9d17-002cb7b459cb" src="https://github.com/user-attachments/assets/5a608e46-0deb-4c33-972f-b3db1692d896" />
 
 4) After successful entry change the configurations of ssh port in the system like-
@@ -66,4 +66,19 @@ using the command: **nano /etc/ssh/sshd_config**
 5) Use: cat [KEY NAME] to view the public key and private key
 <img width="1920" height="1080" alt="2e1a2998-1009-4f70-8fae-b7f46caa6c0c" src="https://github.com/user-attachments/assets/c11254a4-8d5a-4317-9412-4eb389c1346f" />
 
-6) 
+6) Now, take the public to copy it into the target machine so that it become easy to gain access using keys only.
+7) Create the ssh folder in the root folder of the target machine and activate it for read, write and execute access using-
+**mkdir -p ~/.ssh**
+**chmod 700 ~/.ssh** ; where chmod: change mode and 700: Read, Write, Execute access
+9) Now, create and edit the text editor as same as the name of the public key mentioned in above step using:
+**nano ~/.ssh/[PUBLIC KEY NAME]**
+10) Exit from the editor and Give it raed and write access but remove access from of writing from all the home using-
+**chmod 600 ~/.ssh/[PUBLIC KEY NAME]**
+**chmod go-w ~** ; where 600: Read and write access; g: group; o: Others (everyone else); - : Remove; w :	Write permission; ~	: Your home directory
+It is neccessary because ecause the SSH server refuses to use authorized_keys if other users could read or modify it. Loose permissions are one of the most common reasons key login silently falls back to asking for a password.
+11) Now, try to login using- **ssh -i $env:USERPROFILE\.ssh\[PRIVATE KEY NAME] [TARGET NAME]@[TARGET IP]**.
+12) Now, you able to get successful entry using keys only without the need for the password again.
+<img width="1920" height="1080" alt="220b49f5-e6b9-4fb4-9d17-002cb7b459cb" src="https://github.com/user-attachments/assets/a4d32b1d-5812-4fbe-816d-73e74ca3c7ff" />
+
+# FIREWALL AND ITS IMPLEMENTATION
+1) 
