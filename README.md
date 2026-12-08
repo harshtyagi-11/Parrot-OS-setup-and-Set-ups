@@ -121,3 +121,12 @@ Name the service as lab-dummy
 <img width="1920" height="351" alt="f" src="https://github.com/user-attachments/assets/523649f8-0633-4f75-8db2-73308172b216" />
 <img width="1920" height="1080" alt="Screenshot (114)" src="https://github.com/user-attachments/assets/e0c9cc3b-0c85-4388-a19d-ece27b905771" />
  
+# REVIEW ACCOUNTS, GROUPS AND ADMINISTRATIVE PRIVILEGES
+1) To lists all user accounts on the system, one per line, from the system's user database, use command: **getent passwd**
+<img width="1920" height="1080" alt="Screenshot (116)" src="https://github.com/user-attachments/assets/54fda424-863f-49f4-ae6e-0d0ab6cb707f" />
+
+2) Now, to list all the groups in the system and with which user its access to, use command: **getent group**.
+EXAMPLE: For the "group sudo:x:27:owl,labuser" it means Group name(The name of the group) : Password placeholder(Group passwords aren't used, so it's always x) : GID(The group's numeric ID) : Members(Users in the group (comma-separated). Empty means no secondary members).
+<img width="1920" height="1080" alt="Screenshot (117)" src="https://github.com/user-attachments/assets/cfe40946-6dbb-4882-ab34-4e6ae4aa74e8" />
+
+3) 
