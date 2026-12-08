@@ -104,4 +104,20 @@ EXAMPLE: To refuse the packets from or to the ssh service use: **sudo ufw deny 2
 
 9) This shows that now firewall is successfully implemented.
 
+# UNECCESSARY SERVICE FINDING AND ITS KILLING
+1) Create or find the unnecessary service for the VM. Lets create a service SLEEP in loop mode for the system. Its work is just performs no real task. It doesn't open a network port, read files, accept connections or change anything. Its only visible actions are:
+   a) Writing one log line when it starts.
+   b) Waiting in a loop.
+   c) Writing one log line when it receives SIGTERM.
+Name the service as lab-dummy
+2) Now, Restart the services and start the lab_dummy service and check its status.
+<img width="1920" height="564" alt="Screenshot (111)" src="https://github.com/user-attachments/assets/8fbe7c02-3fdf-46fd-96cd-40f5f9e8f8b7" />
+<img width="1920" height="1080" alt="Screenshot (112)" src="https://github.com/user-attachments/assets/2f66e54b-5987-4da4-8bdc-0dcc88130106" />
 
+3) Now use journalctl -t lab-dummy command to view the PID of the service. Journalctl reads the systemd journal, the central log that systemd collects from almost everything on the system.
+<img width="1920" height="726" alt="s" src="https://github.com/user-attachments/assets/227daf7d-0ab8-4446-b776-b89ae4cbf982" />
+
+4) Now, Kill the service using either Kill -15 [SERVICE NAME] to kill the service gracefully or use Kill -9 [SERVICE NAME] to kill service forcefully.
+<img width="1920" height="351" alt="f" src="https://github.com/user-attachments/assets/523649f8-0633-4f75-8db2-73308172b216" />
+
+5) 
