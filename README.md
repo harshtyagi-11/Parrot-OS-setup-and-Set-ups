@@ -78,7 +78,24 @@ using the command: **nano /etc/ssh/sshd_config**
 It is neccessary because ecause the SSH server refuses to use authorized_keys if other users could read or modify it. Loose permissions are one of the most common reasons key login silently falls back to asking for a password.
 11) Now, try to login using- **ssh -i $env:USERPROFILE\.ssh\[PRIVATE KEY NAME] [TARGET NAME]@[TARGET IP]**.
 12) Now, you able to get successful entry using keys only without the need for the password again.
-<img width="1920" height="1080" alt="220b49f5-e6b9-4fb4-9d17-002cb7b459cb" src="https://github.com/user-attachments/assets/a4d32b1d-5812-4fbe-816d-73e74ca3c7ff" />
+<img width="1920" height="1080" alt="Untitled Design" src="https://github.com/user-attachments/assets/dedcd7c0-197d-46b5-9720-0ba9f2eb1e0e" />
 
 # FIREWALL AND ITS IMPLEMENTATION
-1) 
+1) Parrot OS has the default firewall. To install and enable use: **sudo apt install ufw** and **sudo ufw enable**
+2) Now, check the status using: **systemctl status ufw**
+<img width="1920" height="1080" alt="Screenshot (95)" src="https://github.com/user-attachments/assets/edf45e0d-9d18-4e1e-8e21-8d5af6008cbc" />
+
+3) Now, disable and stop the ufw service in order make changes in it rules.
+<img width="1250" height="181" alt="Screenshot (99)" src="https://github.com/user-attachments/assets/d195fae8-e483-4a7c-a4d3-b538cdc3a652" />
+
+4) Now, make changes in firewall like allowing outgoing but denying all incoming packets using:
+**sudo ufw default deny incoming**
+**sudo ufw default allow outgoing**
+<img width="1920" height="959" alt="Untitled Design" src="https://github.com/user-attachments/assets/56a9bda0-cca6-4d57-b730-adb1e95cd64b" />
+
+5) This is for all packets. But to make only one service to get denied we use: **sudo ufw deny [SERVICE NAME]**
+EXAMPLE: To refuse the packets from or to the ssh service use: **sudo ufw deny 22/tcp**
+6) Now, Enable the ufw service again and check whether the rule is updated or not using: **sudo ufw enable** and **sudo ufw status numbered**
+<img width="1920" height="1080" alt="Screenshot (98)" src="https://github.com/user-attachments/assets/6bb724f6-cb09-4cb9-80a5-9a8f50eb77b7" />
+
+7) This shows that the firewall is now activated and rule is to deny the SSH request.
