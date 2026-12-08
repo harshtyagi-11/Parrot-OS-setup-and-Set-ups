@@ -39,4 +39,11 @@ Custom personal cybersecurity lab built on a Parrot OS, tailored to a specific s
 <img width="1250" height="181" alt="Screenshot (99)" src="https://github.com/user-attachments/assets/378d1110-4903-4aae-87a2-5d759aad256a" />
 
 # REMOTE ACCESS TO THE TARGET MACHINE USING SSH PORT
-1) 
+1) Start with the port scanning of the target IP to check the which port is open and is available to take entry.
+<img width="1920" height="1080" alt="f524bb27-4f8e-4997-9c49-8c82c2e27afb" src="https://github.com/user-attachments/assets/02b46eaf-8362-4b4a-9c7c-21d33cbf6daf" />
+
+2) As a result of port scanning, it showing that ssh port is open.
+3) Now, open the Attack machine(windows) and use command: **ssh @[TARGET NAME][TARGET IP]**
+<img width="1920" height="1080" alt="220b49f5-e6b9-4fb4-9d17-002cb7b459cb" src="https://github.com/user-attachments/assets/5a608e46-0deb-4c33-972f-b3db1692d896" />
+
+4) After successful entry change the configurations of ssh port in the system
