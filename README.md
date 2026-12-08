@@ -39,11 +39,31 @@ Custom personal cybersecurity lab built on a Parrot OS, tailored to a specific s
 <img width="1250" height="181" alt="Screenshot (99)" src="https://github.com/user-attachments/assets/378d1110-4903-4aae-87a2-5d759aad256a" />
 
 # REMOTE ACCESS TO THE TARGET MACHINE USING SSH PORT
-1) Start with the port scanning of the target IP to check the which port is open and is available to take entry.
+1) Start with the port scanning of the target IP using nmap to check the which port is open and is available to take entry.
 <img width="1920" height="1080" alt="f524bb27-4f8e-4997-9c49-8c82c2e27afb" src="https://github.com/user-attachments/assets/02b46eaf-8362-4b4a-9c7c-21d33cbf6daf" />
 
 2) As a result of port scanning, it showing that ssh port is open.
 3) Now, open the Attack machine(windows) and use command: **ssh @[TARGET NAME][TARGET IP]**
 <img width="1920" height="1080" alt="220b49f5-e6b9-4fb4-9d17-002cb7b459cb" src="https://github.com/user-attachments/assets/5a608e46-0deb-4c33-972f-b3db1692d896" />
 
-4) After successful entry change the configurations of ssh port in the system
+4) After successful entry change the configurations of ssh port in the system like-
+   a) PasswordAuthentication no
+   b) PubkeyAuthentication yes
+using the command: **nano /etc/ssh/sshd_config**
+<img width="1920" height="543" alt="m" src="https://github.com/user-attachments/assets/ac3cde15-cc36-4c72-a937-ebf7ec4fc69e" />
+<img width="1920" height="1080" alt="Screenshot (92)" src="https://github.com/user-attachments/assets/546b65ab-b9d2-429d-a045-3ce25ac4c67f" />
+
+6) Now, Restart the ssh service using the remote machine inside the target machine using: **sudo systemctl restart ssh**
+<img width="1920" height="1080" alt="9e9cb9eb-887d-4650-bb57-f009af3902d9" src="https://github.com/user-attachments/assets/f96108f1-2d6e-4172-8a95-2f5a504c0124" />
+
+# GAINING ACCESS USING KEYS
+1) Generate the key in remote machine using: **ssh-keygen -t rsa -b 4098 -C [KEYNAME]
+2) Give the file its name and click on enter.
+3) Its optional to give the passphrase and click enter.
+4) It generated the both public and private key to the system in folder: /root/.ssh/id_rsa/[KEY FILE NAME]
+<img width="1920" height="652" alt="new" src="https://github.com/user-attachments/assets/37869eca-e532-48ef-ba24-90c5512ca5d2" />
+
+5) Use: cat [KEY NAME] to view the public key and private key
+<img width="1920" height="1080" alt="2e1a2998-1009-4f70-8fae-b7f46caa6c0c" src="https://github.com/user-attachments/assets/c11254a4-8d5a-4317-9412-4eb389c1346f" />
+
+6) 
